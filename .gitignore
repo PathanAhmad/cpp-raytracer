@@ -1,0 +1,28 @@
+## Build artifacts
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+## IDE / editor
+.vscode/
+.vs/
+*.vcxproj*
+*.sln
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Binaries
+*.exe
+*.out
+*.app
+
+## Runtime outputs
+raytracer.exe
+
+## Generated renders
+output/

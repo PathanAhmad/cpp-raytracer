@@ -1,0 +1,56 @@
+<?xml version="1.0" standalone="no" ?>
+<!DOCTYPE scene SYSTEM "scene.dtd">
+
+<scene output_file="supersampling_test.png">
+    <background_color r="0.1" g="0.1" b="0.1"/>
+    <camera>
+        <position x="0.0" y="0.0" z="3.0"/>
+        <lookat x="0.0" y="0.0" z="0.0"/>
+        <up x="0.0" y="1.0" z="0.0"/>
+        <horizontal_fov angle="45"/>
+        <resolution horizontal="512" vertical="512"/>
+        <max_bounces n="8"/>
+        <anti samples="9"/>
+    </camera>
+    <lights>
+        <ambient_light>
+            <color r="0.3" g="0.3" b="0.3"/>
+        </ambient_light>
+        <parallel_light>
+            <color r="1.0" g="1.0" b="1.0"/>
+            <direction x="1.0" y="1.0" z="-1.0"/>
+        </parallel_light>
+    </lights>
+    <surfaces>
+        <sphere radius="1.0">
+            <position x="0.0" y="0.0" z="0.0"/>
+            <material_solid>
+                <color r="0.8" g="0.2" b="0.2"/>
+                <phong ka="0.3" kd="0.9" ks="0.5" exponent="50"/>
+                <reflectance r="0.0"/>
+                <transmittance t="0.0"/>
+                <refraction iof="1.0"/>
+            </material_solid>
+        </sphere>
+        <sphere radius="0.5">
+            <position x="1.5" y="0.0" z="0.0"/>
+            <material_solid>
+                <color r="0.2" g="0.8" b="0.2"/>
+                <phong ka="0.3" kd="0.9" ks="0.5" exponent="50"/>
+                <reflectance r="0.0"/>
+                <transmittance t="0.0"/>
+                <refraction iof="1.0"/>
+            </material_solid>
+        </sphere>
+        <sphere radius="0.3">
+            <position x="-1.0" y="0.5" z="0.0"/>
+            <material_solid>
+                <color r="0.2" g="0.2" b="0.8"/>
+                <phong ka="0.3" kd="0.9" ks="0.5" exponent="50"/>
+                <reflectance r="0.0"/>
+                <transmittance t="0.0"/>
+                <refraction iof="1.0"/>
+            </material_solid>
+        </sphere>
+    </surfaces>
+</scene> 

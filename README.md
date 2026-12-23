@@ -2,7 +2,7 @@
 
 A small ray tracer written in **C++17** that renders **PNG** images from **XML scene descriptions**. This is the “Lab 3b” (advanced) version: reflections/refraction, textured materials, object/camera transforms, and more.
 
-If you’re a recruiter: this project demonstrates **C++**, **linear algebra**, **geometry/intersections**, **recursive ray tracing**, and practical **asset parsing** (XML + OBJ + image loading).
+The code covers **C++**, **linear algebra**, **geometry/intersections**, **recursive ray tracing**, and practical **asset parsing** (XML + OBJ + image loading).
 
 *Origin:* built as part of a Foundations of Computer Graphics course assignment, then iterated on for completeness/readability.
 
